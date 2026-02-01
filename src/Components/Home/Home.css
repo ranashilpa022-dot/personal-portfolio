@@ -1,0 +1,200 @@
+header {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 6rem;
+}
+
+/* ===== Container for text and image ===== */
+.home_container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  /* vertical centering */
+  align-items: center;      /* horizontal centering */
+  text-align: center;       /* text center */
+  min-height: 100vh;
+  gap: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+/* ===== Text Styles ===== */
+.home_container h5 {
+  font-size: 1rem;
+  color: rgba(255,255,255,0.6);
+}
+
+.home_container h1 {
+  font-size: 3rem;
+  color: #fff;
+  margin: 0.5rem 0;
+}
+
+.home_container .text-light {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1rem;
+}
+
+/* ===== Buttons ===== */
+.cta {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.btn {
+  padding: 0.7rem 1.5rem;
+  border: 2px solid #4db5ff;
+  border-radius: 0.5rem;
+  background: transparent;
+  color: #4db5ff;
+  cursor: pointer;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #4db5ff;
+  color: #1f1f38;
+}
+
+.btn-primary {
+  background: #4db5ff;
+  color: #1f1f38;
+}
+
+.btn-primary:hover {
+  background: transparent;
+  color: #4db5ff;
+}
+
+/* ===== Social Icons ===== */
+.home_social {
+  position: absolute;
+  left: 2rem;
+  bottom: 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.home_social::after {
+  content: "";
+  width: 1px;
+  height: 2rem;
+  background: #4db5ff;
+}
+
+/* ===== Profile Image ===== */
+.me {
+  width: 250px;
+  height: 250px;
+  margin-top: 5rem;
+  /* margin-bottom: 6rem; */
+  border-radius: 50%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.me img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ===== Scroll Down ===== */
+.scroll_down {
+  position: absolute;
+  right: 2rem;
+  bottom: 3rem;
+  transform: rotate(90deg);
+  font-weight: 300;
+  font-size: 0.9rem;
+  color: #4db5ff;
+  text-decoration: none;
+}
+/* ===== Media Queries ===== */
+
+/* Large screens (Desktops / Wide screens) */
+@media (min-width: 1400px) {
+  .home_container h1 {
+    font-size: 3.5rem;
+  }
+
+  .home_container .text-light {
+    font-size: 1.3rem;
+  }
+
+  .me {
+    width: 300px;
+    height: 300px;
+  }
+}
+
+/* Tablets & small laptops */
+@media (max-width: 1024px) {
+  header {
+    min-height: 100vh;   /* safer than height */
+  }
+
+  .me {
+    width: 220px;
+    height: 220px;
+  }
+}
+
+/* Tablets & large phones */
+@media (max-width: 768px) {
+  .home_social,
+  .scroll_down {
+    display: none;
+  }
+
+  .home_container h1 {
+    font-size: 2.2rem;
+  }
+
+  .home_container .text-light {
+    font-size: 1rem;
+  }
+
+  .cta {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .me {
+    width: 180px;
+    height: 180px;
+  }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  .home_container {
+    padding: 0 1rem;
+  }
+
+  .home_container h1 {
+    font-size: 1.9rem;
+  }
+
+  .home_container h5 {
+    font-size: 0.9rem;
+  }
+
+  .btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .me {
+    width: 150px;
+    height: 150px;
+  }
+}

@@ -1,0 +1,138 @@
+/* ================= ABOUT SECTION ================= */
+
+#about {
+  padding: 5rem 0;
+}
+
+#about h5 {
+  text-align: center;
+  color: var(--color-light);
+}
+
+#about h2 {
+  text-align: center;
+  color: var(--color-primary);
+  margin-bottom: 3rem;
+}
+
+/* ===== MAIN GRID ===== */
+.about_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+/* ===== IMAGE ===== */
+.about_me {
+  width: 100%;
+  max-width: 320px;
+  margin: auto;
+  border-radius: 2rem;
+  background: linear-gradient(
+    45deg,
+    var(--color-primary),
+    transparent
+  );
+  padding: 0.3rem;
+}
+
+.about_me-image {
+  border-radius: 2rem;
+  overflow: hidden;
+}
+
+.about_me-image img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ===== CONTENT ===== */
+.about_content {
+  width: 100%;
+}
+
+/* ===== CARDS ===== */
+.about_cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.about_card {
+  background: var(--color-bg-variant);
+  padding: 1.5rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: var(--transition);
+}
+
+.about_card:hover {
+  border: 1px solid var(--color-primary);
+  background: transparent;
+}
+
+.about_icon {
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  margin-bottom: 0.5rem;
+}
+
+.about_card h5 {
+  font-size: 1rem;
+}
+
+.about_card small {
+  font-size: 0.8rem;
+  color: var(--color-light);
+}
+
+/* ===== TEXT ===== */
+.about_content p {
+  margin-top: 2rem;
+  line-height: 1.8;
+  color: var(--color-light);
+}
+
+/* ================= RESPONSIVE ================= */
+
+/* ===== Tablets ===== */
+@media screen and (max-width: 1024px) {
+  .about_container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about_cards {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 2rem;
+  }
+
+  .about_content p {
+    margin: 2rem auto;
+  }
+}
+
+/* ===== Mobile ===== */
+@media screen and (max-width: 600px) {
+  #about {
+    padding: 3rem 1rem;
+  }
+
+  .about_cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about_me {
+    max-width: 260px;
+  }
+
+  .about_card {
+    padding: 1.2rem;
+  }
+
+  .about_content p {
+    font-size: 0.9rem;
+  }
+}
